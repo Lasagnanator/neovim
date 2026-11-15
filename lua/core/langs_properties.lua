@@ -139,6 +139,11 @@ return {
         mason = { "tinymist" },
         treesitter = { "typst" },
     },
+    vue = {
+        dependencies = { "web" },
+        mason = { "vue-language-server" },
+        treesitter = { "vue" },
+    },
     web = {
         dependencies = { "json" },
         mason = { "css-lsp", "html-lsp", "typescript-language-server", "eslint-lsp", "prettierd" },

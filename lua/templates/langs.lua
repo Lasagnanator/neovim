@@ -34,6 +34,7 @@ return {
     terraform = false,
     toml = false,
     typst = false,
+    vue = false,
     web = false,
     xml = false,
     yaml = false,
