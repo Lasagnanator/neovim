@@ -25,6 +25,10 @@ return {
     go = {
         treesitter = { "go", "gomod", "gosum", "gotmpl", "gowork" },
     },
+    haskell = {
+        dependencies = { "yaml" },
+        treesitter = { "haskell" }
+    },
     helm = {
         mason = { "helm-ls" },
         treesitter = { "helm" },
