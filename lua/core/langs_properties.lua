@@ -23,7 +23,6 @@ return {
         treesitter = { "dart" },
     },
     go = {
-        mason = { "gopls", "delve", "gofumpt", "gomodifytags", "goimports", "impl" },
         treesitter = { "go", "gomod", "gosum", "gotmpl", "gowork" },
     },
     helm = {
